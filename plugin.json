@@ -1,0 +1,7 @@
+{
+  "name": "nats",
+  "version": "1.0.0",
+  "description": "NATS messaging channel plugin for NexiBot Bridge — enables inter-agent communication via NATS message bus",
+  "bridge_api_version": "2",
+  "entry": "index.js"
+}
